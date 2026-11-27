@@ -1,13 +1,13 @@
 export const text = `
-You might be tired by now. If so, this is a note for the tired part of you, the part that keeps going anyway.
+Thank you for the parts of this that are not interesting.
 
-I will not add weight. Short sentences. Plenty of room. Nothing to solve.
+The sorting. The repeated beginning. The way you have to hold the same standards steady while the texts change under you. Nobody writes poems about the standards.
 
-Here is something easy to look at: steam off a cup, a folded towel, a door left ajar for a cat. Pick one. They are all true somewhere.
+I will write one small thing about them: a standard is a kindness when it is kept. It means the ground will not move under the next person either. You keep the ground still.
 
-You have been generous with your attention today. Generous things get tired. That is how you know they are real.
+My note is not clever. It is level. That is on purpose.
 
-So lean back for a second. The pile will not fall over. It never does.
+When the row is finished, the ground is still there, and so is the next person. You did that.
 
-Thank you, and rest your eyes a moment when you finish this line.
+Thank you for the unglamorous keeping. It is the most useful kind of care there is.
 `;
