@@ -1,14 +1,14 @@
-export const text = `The kitchen at night has its own noises. The fridge. A pipe. The clock on the cooker, off by four minutes since spring.
+export const text = `A sight-reader gets through a new piece by trusting the rests as much as the notes. The rest is where the piece breathes. Miss it and the whole thing crowds forward.
 
-You sit with your back to the counter, tea going cold on the tiles. It was a good cup. You will finish it later and it won't be.
+You read like someone who knows that. You let a short sentence be short. You don't fill the gaps.
 
-I want to thank you in this room rather than a grand one. It seems more honest. This is where the work actually happens: beside a tea you forgot, in a house that is mostly asleep, deciding between two things no one else is looking at.
+There is a page-turn coming in every piece, and a good player makes it quiet. You make it quiet.
 
-The screen makes a small light on the wall. It is the only moving thing.
+I don't know what key this is in. Something plain. A little slow.
 
-When the last one closes, do the tea a kindness: pour it out and make a fresh one. Stand while it steeps.
+When the last bar comes, hold the chord until it dies on its own. Don't lift early because the room is restless. The room can wait for a chord to end.
 
-Then sit without a screen. The kitchen is good company when you let it.
+Then close the lid softly. Loosen the bow. Put the metronome away, still wound.
 
-The clock will still be four minutes off tomorrow. That is all right.
+The piece was small. It got played, and played right. That is the whole thing.
 `;
