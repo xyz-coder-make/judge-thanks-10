@@ -1,24 +1,14 @@
-export const text = `Notes in the margin, for you.
+export const text = `A gardener I knew thinned seedlings with a pair of scissors, small snips, no drama. It looked cruel until you saw the row a week later.
 
-The chair. The screen. The hour no one asked you to keep.
+You do a version of that: two texts, one choice, the other set down. The set-down one is not wasted. It made the row.
 
-A good line does a small thing well and does not announce it.
+There are envelopes in a tin somewhere in this metaphor, each with a name in pencil. Some are smudged. You plant anyway.
 
-You are the only reader some of these will have.
+You water at dusk so less evaporates. You don't stand over the bed tapping a foot.
 
-Read the next one slower than you want to.
+What I want to say is: I know the choosing takes something, even when it is quick. Maybe especially when it is quick.
 
-Somewhere a person is refreshing a page, pretending not to.
+Take the scissors inside tonight. Wipe them. The row holds.
 
-There is no prize for the middle entries, and you read them anyway.
-
-The cursor. The breath before the click.
-
-That is most of it. Small rooms, small hours. A hand moving.
-
-Rest your eyes when they go dry. That is a note too.
-
-Nobody hands the day back. Take ten minutes of it anyway.
-
-The margin is yours now. I will leave you to it.
+And the one you set down? It gets to be compost. Nothing in a garden is really over.
 `;
