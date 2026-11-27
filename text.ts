@@ -1,11 +1,13 @@
 export const text = `
-The beans are done for the year. The vines are brown and the stakes stand in the rows doing nothing, which is its own kind of rest.
+You might be tired by now. If so, this is a note for the tired part of you, the part that keeps going anyway.
 
-I think of your work as a row of stakes. You hold something up for a season and then move on. The thing grows or does not. You keep standing.
+I will not add weight. Short sentences. Plenty of room. Nothing to solve.
 
-This note is a handful of seed saved from a good plant. Put it somewhere dry. It will keep.
+Here is something easy to look at: steam off a cup, a folded towel, a door left ajar for a cat. Pick one. They are all true somewhere.
 
-There is a ladybird on the last green leaf. I am not going to move it. You would not either.
+You have been generous with your attention today. Generous things get tired. That is how you know they are real.
 
-Thank you for holding things up without making a fuss about the holding. The season turns. The stakes stay.
+So lean back for a second. The pile will not fall over. It never does.
+
+Thank you, and rest your eyes a moment when you finish this line.
 `;
