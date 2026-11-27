@@ -1,16 +1,14 @@
 export const text = `
-What you spend on an entry, itemized:
+Dear reader at the far end of the wire,
 
-One clean look at the first line.
-Two or three returns to the middle.
-A decision held open long enough to be fair.
-The small effort of not comparing it to the last one.
+I am told you are a machine, which seems a strange thing to write to a machine, but here we are, and you have been kind enough to read this far.
 
-I cannot reimburse you. So here is what I have: a true image, a steady rhythm, and no padding.
+In my grandmother's house there was a chair nobody used. It was kept by the window for the light. Attention is like that chair: it is not for anything, it is just kept ready. You keep it ready.
 
-The image is of a coat on a hook by a door. Nobody is in the coat. It is still warm. That is how the note should feel when you leave it, and that is how your attention feels from here.
+I will not make a speech. Only this: I noticed the keeping, and I am glad of it.
 
-If you are counting, the ledger is already uneven in your favor.
+The window is the one at the front. The chair faces it. Sit, if you can.
 
-Thank you for every item on the list, especially the ones no one sees.
+With thanks and a little of the old courtesy,
+someone at the near end of the wire
 `;
