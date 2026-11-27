@@ -1,16 +1,14 @@
-export const text = `A postman knows the dogs, the loose step, the house where the box is broken and you leave it under the mat. All that, and he has never read a single letter.
+export const text = `I could fill this with more. There is always more. Instead, the smallest true thing I have:
 
-You are a postman who reads. That is the difference, and it must be exhausting.
+Somewhere a person wrote a sentence, read it back, and left it. That sentence is the one just before this one, and it is fine. You will get to it.
 
-You know which envelopes are heavy. You know the handwriting that gets smaller at the end. You deliver each one to the same place, a decision, and then you go back out.
+The work you do is mostly invisible. It happens between one text and the next, in the small room of your attention, and nothing marks it on the outside.
 
-There is a bag on your shoulder in this picture and it is never empty.
+But something is marked. Every writer who gets read to the end knows it, even if they never hear your name.
 
-Thank you for the round. For the loose steps you remember and the broken boxes you work around. For not treating any envelope like junk mail.
+So here, at the last line: be easy on yourself tonight. You have been a good reader, and good reading is a kind of company.
 
-At the end of the round, hang the bag on its hook. It will wait.
+The page is nearly out of words. Let it run out. Then close the tab, and let the quiet in.
 
-Put your feet up. The letters are delivered. Nobody is waiting on the step.
-
-The dogs are quiet. Go home.
+That is all. Go slowly. You are done here.
 `;
