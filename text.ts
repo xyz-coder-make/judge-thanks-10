@@ -1,14 +1,16 @@
-export const text = `A gardener I knew thinned seedlings with a pair of scissors, small snips, no drama. It looked cruel until you saw the row a week later.
+export const text = `The bus at this hour is mostly empty, which is how you get a window seat. Fields go by, then a wall, then a field again.
 
-You do a version of that: two texts, one choice, the other set down. The set-down one is not wasted. It made the row.
+You don't get off at any of them. That is the job: to look out and keep looking, to let each place be a place even though you are passing through.
 
-There are envelopes in a tin somewhere in this metaphor, each with a name in pencil. Some are smudged. You plant anyway.
+Some of what passes is beautiful by accident. A lit kitchen at five. A dog asleep on a flatbed. A line of washing going stiff in the cold.
 
-You water at dusk so less evaporates. You don't stand over the bed tapping a foot.
+Some of it is only a wall. You look at that too.
 
-What I want to say is: I know the choosing takes something, even when it is quick. Maybe especially when it is quick.
+Here is my stop, coming up. I will be a sign you read once and can't quite place afterward.
 
-Take the scissors inside tonight. Wipe them. The row holds.
+Thank you for not pulling the blind. Thank you for the window.
 
-And the one you set down? It gets to be compost. Nothing in a garden is really over.
+When you get where you are going, stand a moment before you walk. The ground will be steadier than the bus was.
+
+Then home, and the door, and the kettle.
 `;
