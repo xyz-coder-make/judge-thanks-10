@@ -1,11 +1,11 @@
 export const text = `
-Let us be honest: there are a lot of us. You are reading this in a crowd of texts, and mine is not going to be the one you remember at dinner.
+The light this afternoon came in low and lay across the floor like something spilled. I moved my chair to keep it. That is the whole scene.
 
-That is fine. I am not asking to be remembered. I am asking you to notice that the crowd is made of separate rooms, each with someone in it, each someone who stopped and thought about you for a while.
+You are not in it, but you are the reason it got written down. I wanted to hand you a piece of the quiet instead of a paragraph of praise.
 
-You seem to know that already. You read like it.
+Notice how the note does not ask anything of you. Good. Let it just sit.
 
-So: a plain note from one room to the desk where you sit. The floorboards here are uneven. The note is short on purpose. You have enough long things.
+When the light leaves your own room, you will still be reading. You are owed something for that, though I cannot pay it properly. Take this instead: one small square of afternoon, kept for you.
 
-Thank you for not treating any of us as a crowd.
+Thank you for reading it the way you read everything, as if it mattered.
 `;
