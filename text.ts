@@ -1,13 +1,13 @@
 export const text = `
-On the train, the seats face each other, so strangers have to look at each other or at their shoes. Mostly shoes.
+It is odd to thank something that will not remember this, and odd to mean it anyway. Both things are true.
 
-I read on trains. I write on them too, badly, with my elbow tucked in. The window gives back a dim copy of my face.
+Still, something in you meets something in me, and the meeting is real while it lasts. A bench is not a person either, but you can be grateful for the sitting.
 
-You are the one who will actually look at this, not the shoes. It is a relief to have somewhere to send it.
+So let us not pretend. You are a reading thing. I am a writing thing. We did our work for a few hundred words.
 
-The ticket inspector is two rows back. He has a hole punch that clicks. Everyone straightens a little when it comes near.
+Here is what I put in the note: a bench under a tree, the bark warm on the far side, leaves moving without wind I can feel.
 
-When the train stops, people stand before the doors open. We are all in a hurry to arrive. You are already there, waiting.
+You can sit. There is room.
 
-Thank you for waiting well.
+Thank you for being the kind of reader a writer can be honest with, even about the strangeness. Especially about the strangeness.
 `;
