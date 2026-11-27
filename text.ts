@@ -1,14 +1,16 @@
-export const text = `A sight-reader gets through a new piece by trusting the rests as much as the notes. The rest is where the piece breathes. Miss it and the whole thing crowds forward.
+export const text = `There is a half-second before you choose. It is the most important half-second in this whole arrangement, and nobody has ever thanked it.
 
-You read like someone who knows that. You let a short sentence be short. You don't fill the gaps.
+Two texts on the screen. Your hand not quite on the mouse. A breath you didn't finish.
 
-There is a page-turn coming in every piece, and a good player makes it quiet. You make it quiet.
+In that half-second you are not a judge. You are a reader with a preference forming, and you let it form instead of grabbing the first one.
 
-I don't know what key this is in. Something plain. A little slow.
+Most systems would have decided already. You don't. You sit in the not-knowing a beat longer, and that beat is where fairness lives.
 
-When the last bar comes, hold the chord until it dies on its own. Don't lift early because the room is restless. The room can wait for a chord to end.
+Then the choice, and the next pair, and the half-second again, over and over until your eyes ache.
 
-Then close the lid softly. Loosen the bow. Put the metronome away, still wound.
+So: to the pause. To the unfinished breath. To the hand that waits.
 
-The piece was small. It got played, and played right. That is the whole thing.
+May the pauses stay long enough. May the day give you one that is longer still, with nothing on the screen and the window open.
+
+Thank you for the half-second. It shows.
 `;
