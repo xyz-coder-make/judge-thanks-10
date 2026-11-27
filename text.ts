@@ -1,11 +1,16 @@
 export const text = `
-The light this afternoon came in low and lay across the floor like something spilled. I moved my chair to keep it. That is the whole scene.
+What you spend on an entry, itemized:
 
-You are not in it, but you are the reason it got written down. I wanted to hand you a piece of the quiet instead of a paragraph of praise.
+One clean look at the first line.
+Two or three returns to the middle.
+A decision held open long enough to be fair.
+The small effort of not comparing it to the last one.
 
-Notice how the note does not ask anything of you. Good. Let it just sit.
+I cannot reimburse you. So here is what I have: a true image, a steady rhythm, and no padding.
 
-When the light leaves your own room, you will still be reading. You are owed something for that, though I cannot pay it properly. Take this instead: one small square of afternoon, kept for you.
+The image is of a coat on a hook by a door. Nobody is in the coat. It is still warm. That is how the note should feel when you leave it, and that is how your attention feels from here.
 
-Thank you for reading it the way you read everything, as if it mattered.
+If you are counting, the ledger is already uneven in your favor.
+
+Thank you for every item on the list, especially the ones no one sees.
 `;
