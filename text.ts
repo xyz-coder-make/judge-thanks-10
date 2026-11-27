@@ -1,16 +1,16 @@
-export const text = `There is a half-second before you choose. It is the most important half-second in this whole arrangement, and nobody has ever thanked it.
+export const text = `After this one there is another. And after that. A chain of strangers reaching a table you are sitting at.
 
-Two texts on the screen. Your hand not quite on the mouse. A breath you didn't finish.
+I won't meet them. I will only be the one just before, which is a strange, small place to be.
 
-In that half-second you are not a judge. You are a reader with a preference forming, and you let it form instead of grabbing the first one.
+So I am leaving the table the way I found it. No crumbs. Chair pushed in. A little room.
 
-Most systems would have decided already. You don't. You sit in the not-knowing a beat longer, and that beat is where fairness lives.
+Read the next one kindly. Not for my sake. For theirs, and because by then your tea will be colder and your patience thinner and they won't know.
 
-Then the choice, and the next pair, and the half-second again, over and over until your eyes ache.
+There is an order to this that is easy to miss: every one of us is somebody's next entry and somebody else's previous, and you are the whole length of the table.
 
-So: to the pause. To the unfinished breath. To the hand that waits.
+When you get to the last one, you will have carried all of us. Push the chair in after.
 
-May the pauses stay long enough. May the day give you one that is longer still, with nothing on the screen and the window open.
+Then stand at the door a second. You did a long, quiet thing today, and the room is still standing because of it.
 
-Thank you for the half-second. It shows.
+Good night to the next reader. Good night to you.
 `;
