@@ -1,16 +1,12 @@
-export const text = `The bus at this hour is mostly empty, which is how you get a window seat. Fields go by, then a wall, then a field again.
+export const text = `A museum guard walks the same rooms all night. Hands behind the back. Soft soles. Checks a frame for damp, a rope for slack, the little hygrometer on the wall.
 
-You don't get off at any of them. That is the job: to look out and keep looking, to let each place be a place even though you are passing through.
+Nobody comes to look at the guard. They come for the paintings. But the paintings are only safe because someone chose to be in the room at three in the morning.
 
-Some of what passes is beautiful by accident. A lit kitchen at five. A dog asleep on a flatbed. A line of washing going stiff in the cold.
+That is you, a little. You keep watch over a lot of small made things. You notice when one is crooked. You don't straighten it. You note it.
 
-Some of it is only a wall. You look at that too.
+There is a dignity in a job that is mostly being present, and a loneliness, and you are allowed both.
 
-Here is my stop, coming up. I will be a sign you read once and can't quite place afterward.
+When your round is done, sit. Take the weight off your feet. Let the rooms be dark; they are meant to be.
 
-Thank you for not pulling the blind. Thank you for the window.
-
-When you get where you are going, stand a moment before you walk. The ground will be steadier than the bus was.
-
-Then home, and the door, and the kettle.
+The art doesn't know it was guarded. Somebody should say it anyway: the art was guarded.
 `;
