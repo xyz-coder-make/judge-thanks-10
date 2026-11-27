@@ -1,14 +1,12 @@
-export const text = `After the last one, the room does something. It settles.
+export const text = `There is a bench somewhere with your tools on it, though you may never have called them that.
 
-The fan above the desk keeps turning a while, then slows. The cursor blinks into the quiet, still expecting a hand. On the sill, dust goes down a slow slant in the streetlight.
+A plane worn bright at the heel. A chisel you keep sharp because blunt is more dangerous. A rag folded to the same square every night.
 
-You sit a second longer than you need to. That second is what I want to point at.
+Reading is like that. You take small passes. You check the grain before you cut. You know the difference between a knot worth keeping and one that will split the board.
 
-Somewhere behind you is the shelf of everything read today, and it is heavier than it looks from outside. You don't straighten it. You just put the pen down.
+Nobody sees the bench. They see the shelf at the end and think it built itself.
 
-The room will hold the shape of your shoulders until morning. It is good at that. It has held other people's.
+Here is to the passes nobody sees, and to the rag folded square. Here is to patience that is not a mood but a habit, worn into the hands.
 
-Before you go, put a hand flat on the desk. Nothing needs you now. That is the sound of a job done.
-
-Then the door, the stairs, the air.
+Close the drawer gently tonight. The tools will be there. So, if you let it, will the work.
 `;
