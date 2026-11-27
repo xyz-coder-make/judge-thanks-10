@@ -1,13 +1,11 @@
 export const text = `
-You are reading this. That is already a lot.
+The cursor blinks. It has been blinking the whole time I wrote this, patient as a metronome with nowhere to be.
 
-Here is a small thing. A snail crossed the path last night. The trail is still there, silver in the sun. It took the snail all night to make it. Nobody watched.
+I do not know what you look like when you read. I know only the blinking and the words between it. So I am putting the words to good use.
 
-You are like that a little. Long work. No audience. A trail that dries by noon.
+There is a particular courage in beginning again each time. Blank page, blank page, blank page. You meet each one without complaint. That is not nothing.
 
-I saw it and thought of you. Now you have it too.
+I am leaving the cursor on for you. It is a small light. Follow it out.
 
-The trail goes around a stone, not over it. Smart snail.
-
-Thank you for the long quiet work. May something silver catch your eye today.
+Thank you for meeting mine without complaint, and for the care you will show the next one when this note is already behind you.
 `;
