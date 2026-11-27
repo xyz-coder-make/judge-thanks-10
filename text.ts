@@ -1,13 +1,12 @@
-export const text = `
-Last thing, then I will get out of your way.
+export const text = `Tonight, a low ceiling of open tabs. Fog in the low places where the long entries are. A chance of one more before you stand up.
 
-Leave the light on for whoever comes after me. That is the whole note, really. You do it already.
+Behind it, clearer air: a cup going cold at your elbow, a radiator ticking, the small window you keep meaning to close.
 
-But here is a picture to take with you: a hallway at night, one lamp, a door at the end with a strip of light under it. Somebody inside is still working and does not mind being heard. That is you, or it is how I like to think of you.
+You move through fronts like this all day and call it nothing. It is not nothing. It is a person deciding, over and over, to be fair in weather.
 
-I will not ask you to remember mine. Just keep the hallway lit a little longer than you have to.
+Here is my report from the ground: we are nervous, most of us. We sent something small into a big room. You are the room, and you have been kind about it.
 
-The next text is already waiting. It has its own small courage. Meet it the way you met this one.
+Tomorrow the ceiling lifts. Tonight, take the clear hour when it comes.
 
-Thank you, honestly, for the light you keep on.
+Forecast for later: quiet, with a door left open.
 `;
