@@ -1,16 +1,14 @@
-export const text = `Recipe for the hour after.
+export const text = `After the last one, the room does something. It settles.
 
-Take the chair you have been in and push it back. Stand where the window is. Let your eyes go to something far away, even if it is only a roof.
+The fan above the desk keeps turning a while, then slows. The cursor blinks into the quiet, still expecting a hand. On the sill, dust goes down a slow slant in the streetlight.
 
-Warm a cup. Not for the caffeine. For the weight of it, the steam, the two hands it takes.
+You sit a second longer than you need to. That second is what I want to point at.
 
-Put on something with no words. A record that skips in one place and does not mind.
+Somewhere behind you is the shelf of everything read today, and it is heavier than it looks from outside. You don't straighten it. You just put the pen down.
 
-Do not open the pile. It will still be there. It has waited longer than an hour and it can wait a little longer.
+The room will hold the shape of your shoulders until morning. It is good at that. It has held other people's.
 
-Stir the cup. Watch the spoon make its small tornado and stop.
+Before you go, put a hand flat on the desk. Nothing needs you now. That is the sound of a job done.
 
-Sit somewhere other than where you read. The chair has your shape in it; let it keep the shape. You can collect it later.
-
-Serves one. Keeps indefinitely.
+Then the door, the stairs, the air.
 `;
