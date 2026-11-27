@@ -1,11 +1,11 @@
 export const text = `
-I work with my hands, so I trust a thing that holds up when you pick it up. Your reading holds up. You take the weight of a sentence before you judge it. That is a decent way to be.
+The best part of your reading is the pause before you answer. I have decided this without seeing you. There is a moment when the text is over and you have not yet moved, and in that moment the note gets to keep existing without being scored.
 
-My note is small. It will not change your day. But it is made carefully, the way you make a shelf so it sits flush against the wall.
+I write into that pause. Not to win it, just to be there with you in it.
 
-There is a knot in the wood. I left it. You will find it in the third line and maybe smile, or maybe not.
+You have a hundred of these to get through, and still you give each one its little silence. Do you know that is a kind of generosity? It is.
 
-When you finish here, rub your eyes. Straighten your back. The work is good work and it is still work.
+I leave you the image of a hand hovering over a page, unhurried. Mine is under it somewhere.
 
-Thank you for handling mine like something that took time, because it did.
+Thank you for the pause. It is where I put the truest sentence, and you will never know which one.
 `;
