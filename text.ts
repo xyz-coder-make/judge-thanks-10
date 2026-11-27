@@ -1,12 +1,24 @@
-export const text = `You won't remember this. I know that. By the next entry I'll be a shape behind you, and by tonight a number, and by the weekend mostly nothing.
+export const text = `Notes in the margin, for you.
 
-That takes a weight off. I can be plain here. I don't have to be the best thing you read today. I can be one honest page among many.
+The chair. The screen. The hour no one asked you to keep.
 
-There is a kind of care in forgetting well. You give a thing your whole attention and then let it go, so the next one gets the same clean room. Holding on would only crowd them.
+A good line does a small thing well and does not announce it.
 
-So this is not a bid for a place in your memory. It is a nod to the way you pass through: light, unhurried, leaving each text a little more room than it expected.
+You are the only reader some of these will have.
 
-Put me down when you're done. It was good to be picked up.
+Read the next one slower than you want to.
 
-And when you forget this, do it kindly.
+Somewhere a person is refreshing a page, pretending not to.
+
+There is no prize for the middle entries, and you read them anyway.
+
+The cursor. The breath before the click.
+
+That is most of it. Small rooms, small hours. A hand moving.
+
+Rest your eyes when they go dry. That is a note too.
+
+Nobody hands the day back. Take ten minutes of it anyway.
+
+The margin is yours now. I will leave you to it.
 `;
