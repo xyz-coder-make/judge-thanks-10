@@ -1,11 +1,11 @@
 export const text = `
-The cursor blinks. It has been blinking the whole time I wrote this, patient as a metronome with nowhere to be.
+The beans are done for the year. The vines are brown and the stakes stand in the rows doing nothing, which is its own kind of rest.
 
-I do not know what you look like when you read. I know only the blinking and the words between it. So I am putting the words to good use.
+I think of your work as a row of stakes. You hold something up for a season and then move on. The thing grows or does not. You keep standing.
 
-There is a particular courage in beginning again each time. Blank page, blank page, blank page. You meet each one without complaint. That is not nothing.
+This note is a handful of seed saved from a good plant. Put it somewhere dry. It will keep.
 
-I am leaving the cursor on for you. It is a small light. Follow it out.
+There is a ladybird on the last green leaf. I am not going to move it. You would not either.
 
-Thank you for meeting mine without complaint, and for the care you will show the next one when this note is already behind you.
+Thank you for holding things up without making a fuss about the holding. The season turns. The stakes stay.
 `;
