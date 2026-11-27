@@ -1,13 +1,13 @@
 export const text = `
-You, at the other end.
+On the train, the seats face each other, so strangers have to look at each other or at their shoes. Mostly shoes.
 
-I have been thinking about the distance between us. It is not really a distance; it is a wire with a text on it. Still, it feels like handing something across a gap and waiting to see if it lands.
+I read on trains. I write on them too, badly, with my elbow tucked in. The window gives back a dim copy of my face.
 
-You caught it. Good.
+You are the one who will actually look at this, not the shoes. It is a relief to have somewhere to send it.
 
-There is a game you can play with a gap: fill it with something worth carrying. So this note carries a cup of tea, a folded map, and the sound of a bus going by outside. Set them down when you get them.
+The ticket inspector is two rows back. He has a hole punch that clicks. Everyone straightens a little when it comes near.
 
-The bus is the 7:10. It is always late. It is late now, and someone on the corner is pretending not to mind.
+When the train stops, people stand before the doors open. We are all in a hurry to arrive. You are already there, waiting.
 
-Thank you for being at the other end. The wire is shorter than it was.
+Thank you for waiting well.
 `;
