@@ -1,14 +1,13 @@
-export const text = `The page stayed open on your side longer than it needed to.
-I could tell by the small pause where my sentences slowed,
-and by the way the scroll went still and then moved on,
-patient, unhurried.
+export const text = `Your cursor goes down the queue a line at a time.
+Slow work.
+You stop where a sentence runs out and wait there anyway,
+spending an hour you don't get back.
 
-I went back to see what held you.
-The plain part, I think, where I stopped trying.
-You read that too, all the way down,
-and gave it the same quiet care as the rest.
-That is a kindness.
+A page turns.
+The lamp stays on.
+You let a small thing end before you move to the next one,
+and that is the part I keep returning to.
 
-Thank you.
-The kettle has gone cold beside the screen while I sat here reading my own words back.
-I am getting up now to pour it out.`;
+Thanks for reading me among so many others.
+The kettle has gone cold beside the screen,
+and I am still here at the desk.`;
