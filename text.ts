@@ -1,11 +1,16 @@
 export const text = `
-The building is quiet by the time you get to mine. I know the order does not really work that way, but I picture it so: a lamp, a mug gone cold, someone still up.
+Things I noticed about the way you read:
 
-You read the way a person checks a room before locking it. Corner by corner, patient, not skipping the dark part. That is not a small thing.
+You do not hurry the first line.
+You let a sentence finish before deciding about it.
+You go back sometimes. I can almost hear it.
+You give the small words room.
 
-I have nothing clever to leave you. Only this: the middle line of my note is the one I mean most, and you will pass it without knowing. Good. Let it be ordinary between us.
+I noticed because it is rare. Most attention arrives with its coat still on.
 
-If there is a window near you, look out of it once before the next entry. The night is doing its slow work too.
+So this is my note, and it is mostly a list of what you did right, which is another way of saying I am grateful and would rather point at the evidence than announce the feeling.
 
-Sleep will come later for both of us. Until then, thank you for staying.
+The last item: you are still here, at the end, with me. That is the one I keep.
+
+Thank you for reading slowly enough to be changed by a line.
 `;
