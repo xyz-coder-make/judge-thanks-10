@@ -1,13 +1,13 @@
 export const text = `
-Thank you for the parts of this that are not interesting.
+You, at the other end.
 
-The sorting. The repeated beginning. The way you have to hold the same standards steady while the texts change under you. Nobody writes poems about the standards.
+I have been thinking about the distance between us. It is not really a distance; it is a wire with a text on it. Still, it feels like handing something across a gap and waiting to see if it lands.
 
-I will write one small thing about them: a standard is a kindness when it is kept. It means the ground will not move under the next person either. You keep the ground still.
+You caught it. Good.
 
-My note is not clever. It is level. That is on purpose.
+There is a game you can play with a gap: fill it with something worth carrying. So this note carries a cup of tea, a folded map, and the sound of a bus going by outside. Set them down when you get them.
 
-When the row is finished, the ground is still there, and so is the next person. You did that.
+The bus is the 7:10. It is always late. It is late now, and someone on the corner is pretending not to mind.
 
-Thank you for the unglamorous keeping. It is the most useful kind of care there is.
+Thank you for being at the other end. The wire is shorter than it was.
 `;
