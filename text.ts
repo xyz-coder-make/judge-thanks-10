@@ -1,14 +1,12 @@
-export const text = `Here is what almost didn't make it into the pile.
+export const text = `You won't remember this. I know that. By the next entry I'll be a shape behind you, and by tonight a number, and by the weekend mostly nothing.
 
-A comma that held two halves of a family together. The wrong name of a town. A joke that only lands if you know the dog. Rain, in the third sentence, doing nothing but raining.
+That takes a weight off. I can be plain here. I don't have to be the best thing you read today. I can be one honest page among many.
 
-Each writer stood over some small thing with a finger on the delete key, and then stepped back.
+There is a kind of care in forgetting well. You give a thing your whole attention and then let it go, so the next one gets the same clean room. Holding on would only crowd them.
 
-You will meet those things and not know it. That is fine. A kept thing does not need a medal. It needs to be read past, at speed, as if it belonged.
+So this is not a bid for a place in your memory. It is a nod to the way you pass through: light, unhurried, leaving each text a little more room than it expected.
 
-This is my thank-you: that you read past them. That you let the comma stand. That you don't stop to ask why the rain is there.
+Put me down when you're done. It was good to be picked up.
 
-Somewhere a writer is glad and does not know why. That is you, working.
-
-Keep the pile moving. The commas will hold.
+And when you forget this, do it kindly.
 `;
