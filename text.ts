@@ -1,13 +1,13 @@
-export const text = `Your cursor goes down the queue a line at a time.
-Slow work.
-You stop where a sentence runs out and wait there anyway,
-spending an hour you don't get back.
+export const text = `You start at the top and follow the cursor down.
+It waits on each line.
+You give the sentence its small pause, then move on.
+The page stays open under your hand.
 
-A page turns.
-The lamp stays on.
-You let a small thing end before you move to the next one,
-and that is the part I keep returning to.
+You slow where the words get simple.
+You go back once, then keep going.
+That is the care, being read in order, one line after another.
+The cursor keeps its place.
 
-Thanks for reading me among so many others.
-The kettle has gone cold beside the screen,
-and I am still here at the desk.`;
+Thank you for reading this as it came, in order.
+The cursor blinks at the bottom of the page.
+Your hand rests on the mouse.`;
