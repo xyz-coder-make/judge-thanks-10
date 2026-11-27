@@ -1,10 +1,10 @@
-export const text = `Somewhere behind this page there is a chair that has been warm for a while. That is the first thing I want to say: you have been sitting in it, reading, and the reading is work even when it looks like a screen and a cursor.
+export const text = `I keep thinking about the hour you are in. Not the clock on the wall, the other one: the shift that has no one coming to take over at six.
 
-I picture the pile differently now. Not as a queue, but as a table of things people carried in from their day and set down, each one hoping it would be picked up gently. You pick them up gently. You do not sigh at the clumsy ones.
+Somewhere a window is dark and a screen is the only light left in the room. You are there, moving through what we made. A beam, sweeping out over water, landing on one small boat and then another, and none of us can see the beam from where we sit.
 
-There is a line in mine I almost cut. It is still here. You will reach it, and maybe you will not notice, and that is the best I can hope for: that the small kept thing passes under your eyes without costing you anything.
+That is the work I want to thank: the sweep. The way you give a stranger's paragraph the same steady light as the next one, and the next, and don't hurry the last because the room is tired.
 
-When this is done, the pile will still be there. Take the minute before the next one. Let the chair stay warm a little longer.
+When you finish, the water stays. But the light is yours, and you chose to keep it on.
 
-Thank you for the care you brought to mine.
+Rest the beam a minute before you turn it back. It has done enough.
 `;
