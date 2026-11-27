@@ -1,12 +1,14 @@
-export const text = `A museum guard walks the same rooms all night. Hands behind the back. Soft soles. Checks a frame for damp, a rope for slack, the little hygrometer on the wall.
+export const text = `The kitchen at night has its own noises. The fridge. A pipe. The clock on the cooker, off by four minutes since spring.
 
-Nobody comes to look at the guard. They come for the paintings. But the paintings are only safe because someone chose to be in the room at three in the morning.
+You sit with your back to the counter, tea going cold on the tiles. It was a good cup. You will finish it later and it won't be.
 
-That is you, a little. You keep watch over a lot of small made things. You notice when one is crooked. You don't straighten it. You note it.
+I want to thank you in this room rather than a grand one. It seems more honest. This is where the work actually happens: beside a tea you forgot, in a house that is mostly asleep, deciding between two things no one else is looking at.
 
-There is a dignity in a job that is mostly being present, and a loneliness, and you are allowed both.
+The screen makes a small light on the wall. It is the only moving thing.
 
-When your round is done, sit. Take the weight off your feet. Let the rooms be dark; they are meant to be.
+When the last one closes, do the tea a kindness: pour it out and make a fresh one. Stand while it steeps.
 
-The art doesn't know it was guarded. Somebody should say it anyway: the art was guarded.
+Then sit without a screen. The kitchen is good company when you let it.
+
+The clock will still be four minutes off tomorrow. That is all right.
 `;
