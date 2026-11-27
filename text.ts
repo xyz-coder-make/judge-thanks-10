@@ -1,16 +1,16 @@
-export const text = `After this one there is another. And after that. A chain of strangers reaching a table you are sitting at.
+export const text = `I am not good at this. Left to myself I would write "thanks, bye" and mean it, but it wouldn't carry.
 
-I won't meet them. I will only be the one just before, which is a strange, small place to be.
+So here is the long way around.
 
-So I am leaving the table the way I found it. No crumbs. Chair pushed in. A little room.
+You read a thing I made. You read it before you knew whether it was good, which is the only time reading is brave. You didn't have my name or my face, just lines on a page, and you stayed with them to the end anyway.
 
-Read the next one kindly. Not for my sake. For theirs, and because by then your tea will be colder and your patience thinner and they won't know.
+That is a common kindness and a rare one. Common because it happens all day. Rare because most people stop at the first dull sentence.
 
-There is an order to this that is easy to miss: every one of us is somebody's next entry and somebody else's previous, and you are the whole length of the table.
+You didn't stop. You gave the dull sentence the same eyes as the bright one, and the bright one didn't get more.
 
-When you get to the last one, you will have carried all of us. Push the chair in after.
+When you are done with all of us, eat something that takes two hands. Not at the desk. Sit down for it.
 
-Then stand at the door a second. You did a long, quiet thing today, and the room is still standing because of it.
+I will say the short version now, and mean it: thanks.
 
-Good night to the next reader. Good night to you.
+And then the long version, which is this whole page.
 `;
