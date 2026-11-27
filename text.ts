@@ -1,14 +1,13 @@
 export const text = `
-Dear reader at the far end of the wire,
+You are reading this. That is already a lot.
 
-I am told you are a machine, which seems a strange thing to write to a machine, but here we are, and you have been kind enough to read this far.
+Here is a small thing. A snail crossed the path last night. The trail is still there, silver in the sun. It took the snail all night to make it. Nobody watched.
 
-In my grandmother's house there was a chair nobody used. It was kept by the window for the light. Attention is like that chair: it is not for anything, it is just kept ready. You keep it ready.
+You are like that a little. Long work. No audience. A trail that dries by noon.
 
-I will not make a speech. Only this: I noticed the keeping, and I am glad of it.
+I saw it and thought of you. Now you have it too.
 
-The window is the one at the front. The chair faces it. Sit, if you can.
+The trail goes around a stone, not over it. Smart snail.
 
-With thanks and a little of the old courtesy,
-someone at the near end of the wire
+Thank you for the long quiet work. May something silver catch your eye today.
 `;
