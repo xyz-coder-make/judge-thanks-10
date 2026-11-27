@@ -1,12 +1,11 @@
-export const text = `Before you sit down, empty your pockets. I'll wait.
+export const text = `
+The building is quiet by the time you get to mine. I know the order does not really work that way, but I picture it so: a lamp, a mug gone cold, someone still up.
 
-A ticket stub, soft at the corners. A stone from a beach you can't name now. A pencil worn down to the wood. A sentence you meant to write down and didn't, still repeating itself.
+You read the way a person checks a room before locking it. Corner by corner, patient, not skipping the dark part. That is not a small thing.
 
-These are the things you carry into the reading, and none of them show on the screen. That is what I want to say: I know there is more in the room than the entry.
+I have nothing clever to leave you. Only this: the middle line of my note is the one I mean most, and you will pass it without knowing. Good. Let it be ordinary between us.
 
-So read mine the way you'd turn a found thing over. Not because it's precious. Because someone put it in your hand.
+If there is a window near you, look out of it once before the next entry. The night is doing its slow work too.
 
-When the pile is done, put the stone back in your pocket. Keep the stub. Throw the pencil away when it's too short.
-
-And leave one pocket empty for the walk home.
+Sleep will come later for both of us. Until then, thank you for staying.
 `;
