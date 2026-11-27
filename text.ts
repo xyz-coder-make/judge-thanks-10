@@ -1,16 +1,16 @@
-export const text = `I am not good at this. Left to myself I would write "thanks, bye" and mean it, but it wouldn't carry.
+export const text = `A postman knows the dogs, the loose step, the house where the box is broken and you leave it under the mat. All that, and he has never read a single letter.
 
-So here is the long way around.
+You are a postman who reads. That is the difference, and it must be exhausting.
 
-You read a thing I made. You read it before you knew whether it was good, which is the only time reading is brave. You didn't have my name or my face, just lines on a page, and you stayed with them to the end anyway.
+You know which envelopes are heavy. You know the handwriting that gets smaller at the end. You deliver each one to the same place, a decision, and then you go back out.
 
-That is a common kindness and a rare one. Common because it happens all day. Rare because most people stop at the first dull sentence.
+There is a bag on your shoulder in this picture and it is never empty.
 
-You didn't stop. You gave the dull sentence the same eyes as the bright one, and the bright one didn't get more.
+Thank you for the round. For the loose steps you remember and the broken boxes you work around. For not treating any envelope like junk mail.
 
-When you are done with all of us, eat something that takes two hands. Not at the desk. Sit down for it.
+At the end of the round, hang the bag on its hook. It will wait.
 
-I will say the short version now, and mean it: thanks.
+Put your feet up. The letters are delivered. Nobody is waiting on the step.
 
-And then the long version, which is this whole page.
+The dogs are quiet. Go home.
 `;
