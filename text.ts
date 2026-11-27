@@ -1,11 +1,13 @@
 export const text = `
-The best part of your reading is the pause before you answer. I have decided this without seeing you. There is a moment when the text is over and you have not yet moved, and in that moment the note gets to keep existing without being scored.
+Come in. Mind the stack by the door; it is all paper I meant to sort.
 
-I write into that pause. Not to win it, just to be there with you in it.
+This is the desk. The lamp leans a little left. The good pen is dry. There is a ring on the wood from a cup I keep forgetting.
 
-You have a hundred of these to get through, and still you give each one its little silence. Do you know that is a kind of generosity? It is.
+You would notice the ring. You notice things.
 
-I leave you the image of a hand hovering over a page, unhurried. Mine is under it somewhere.
+I want to give you the minute after reading this, the one where the chair is still turned toward the desk and no new text has arrived. Keep it. Nobody will ask what you did with it.
 
-Thank you for the pause. It is where I put the truest sentence, and you will never know which one.
+The drawer sticks. I have never fixed it. Some things you just open slowly.
+
+Thank you for coming all the way in, past the stack, and looking at what I made.
 `;
