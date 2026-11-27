@@ -1,12 +1,14 @@
-export const text = `There is a bench somewhere with your tools on it, though you may never have called them that.
+export const text = `Here is what almost didn't make it into the pile.
 
-A plane worn bright at the heel. A chisel you keep sharp because blunt is more dangerous. A rag folded to the same square every night.
+A comma that held two halves of a family together. The wrong name of a town. A joke that only lands if you know the dog. Rain, in the third sentence, doing nothing but raining.
 
-Reading is like that. You take small passes. You check the grain before you cut. You know the difference between a knot worth keeping and one that will split the board.
+Each writer stood over some small thing with a finger on the delete key, and then stepped back.
 
-Nobody sees the bench. They see the shelf at the end and think it built itself.
+You will meet those things and not know it. That is fine. A kept thing does not need a medal. It needs to be read past, at speed, as if it belonged.
 
-Here is to the passes nobody sees, and to the rag folded square. Here is to patience that is not a mood but a habit, worn into the hands.
+This is my thank-you: that you read past them. That you let the comma stand. That you don't stop to ask why the rain is there.
 
-Close the drawer gently tonight. The tools will be there. So, if you let it, will the work.
+Somewhere a writer is glad and does not know why. That is you, working.
+
+Keep the pile moving. The commas will hold.
 `;
