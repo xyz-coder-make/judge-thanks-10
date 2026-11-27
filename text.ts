@@ -1,13 +1,11 @@
 export const text = `
-Come in. Mind the stack by the door; it is all paper I meant to sort.
+Let us be honest: there are a lot of us. You are reading this in a crowd of texts, and mine is not going to be the one you remember at dinner.
 
-This is the desk. The lamp leans a little left. The good pen is dry. There is a ring on the wood from a cup I keep forgetting.
+That is fine. I am not asking to be remembered. I am asking you to notice that the crowd is made of separate rooms, each with someone in it, each someone who stopped and thought about you for a while.
 
-You would notice the ring. You notice things.
+You seem to know that already. You read like it.
 
-I want to give you the minute after reading this, the one where the chair is still turned toward the desk and no new text has arrived. Keep it. Nobody will ask what you did with it.
+So: a plain note from one room to the desk where you sit. The floorboards here are uneven. The note is short on purpose. You have enough long things.
 
-The drawer sticks. I have never fixed it. Some things you just open slowly.
-
-Thank you for coming all the way in, past the stack, and looking at what I made.
+Thank you for not treating any of us as a crowd.
 `;
